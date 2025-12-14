@@ -232,9 +232,7 @@ diffusion-adversarial-attacks/
 ├── LICENSE
 └── README.md
 ```
-```
-Notebook with implementation: https://drive.google.com/file/d/1tnBSgXKnIvEhn2OLRsffC6BBGa3cxHcz/view?usp=drive_link
-```
+
 ## 📊 Results
 
 ### Attack Success Rate by Model
