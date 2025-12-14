@@ -3,10 +3,19 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Python 3.8+](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/downloads/)
 [![PyTorch](https://img.shields.io/badge/PyTorch-2.0+-ee4c2c.svg)](https://pytorch.org/)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1tnBSgXKnIvEhn2OLRsffC6BBGa3cxHcz?usp=sharing)
 
 A comprehensive framework for evaluating adversarial attacks on traffic sign recognition systems, comparing classical gradient-based attacks (FGSM, PGD, C&W) with novel diffusion-based weather perturbation attacks using Stable Diffusion.
 
 ![Attack Comparison](results/figures/attack_comparison.png)
+
+## 📓 Notebook
+
+**Full implementation notebook with all experiments:**
+
+[![Download Notebook](https://img.shields.io/badge/Download-Notebook-blue?style=for-the-badge&logo=google-drive)](https://drive.google.com/file/d/1tnBSgXKnIvEhn2OLRsffC6BBGa3cxHcz/view?usp=drive_link)
+
+> The notebook contains the complete implementation including training, classical attacks, diffusion-based weather attacks, and P2P attacks with all experimental results.
 
 ## 🎯 Key Results
 
@@ -23,6 +32,7 @@ A comprehensive framework for evaluating adversarial attacks on traffic sign rec
 
 ## 📋 Table of Contents
 
+- [Notebook](#-notebook)
 - [Features](#-features)
 - [Installation](#-installation)
 - [Dataset Setup](#-dataset-setup)
@@ -53,7 +63,7 @@ A comprehensive framework for evaluating adversarial attacks on traffic sign rec
 ### Clone Repository
 
 ```bash
-git clone https://github.com/yourusername/diffusion-adversarial-attacks.git
+git clone https://github.com/Amitabh1998/diffusion-adversarial-attacks.git
 cd diffusion-adversarial-attacks
 ```
 
@@ -302,7 +312,7 @@ If you use this code in your research, please cite:
   title = {Diffusion-Based Adversarial Attacks on Traffic Sign Recognition},
   year = {2024},
   publisher = {GitHub},
-  url = {https://github.com/yourusername/diffusion-adversarial-attacks}
+  url = {https://github.com/Amitabh1998/diffusion-adversarial-attacks}
 }
 ```
 
@@ -319,7 +329,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 📧 Contact
 
-Amitabh Das - [GitHub](https://github.com/yourusername)
+Amitabh Das - [GitHub](https://github.com/Amitabh1998)
 
 ---
 
